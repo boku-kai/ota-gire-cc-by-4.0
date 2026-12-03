@@ -1,0 +1,24 @@
+{
+ "id": "w123",
+ "repo": "ota-gire-cc-by-4.0",
+ "repository": "https://github.com/boku-kai/ota-gire-cc-by-4.0",
+ "title": "太田切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://colbase.nich.go.jp/collection_items/kyuhaku/B129",
+  "license": "CC BY 4.0 互換 (ColBase 利用規約)",
+  "artist": "伝藤原公任筆",
+  "credit": "ColBase (九州国立博物館)"
+ }
+}
